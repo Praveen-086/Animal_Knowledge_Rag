@@ -1,0 +1,9 @@
+
+langchain-text-splitters
+langchain-huggingface
+langchain-community
+langchain-classic
+langchain-google-genai
+chromadb
+sentence-transformers
+python-dotenv
